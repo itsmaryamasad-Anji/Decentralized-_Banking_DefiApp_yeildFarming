@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Decentralized-_Banking_DefiApp_yeildFarming/static/css/main.0a58ef09.css",
+    "main.js": "/Decentralized-_Banking_DefiApp_yeildFarming/static/js/main.465f8575.js",
+    "static/js/453.96453769.chunk.js": "/Decentralized-_Banking_DefiApp_yeildFarming/static/js/453.96453769.chunk.js",
+    "static/media/tether.png": "/Decentralized-_Banking_DefiApp_yeildFarming/static/media/tether.0a43f5e7d38f0c64b3d3.png",
+    "index.html": "/Decentralized-_Banking_DefiApp_yeildFarming/index.html",
+    "main.0a58ef09.css.map": "/Decentralized-_Banking_DefiApp_yeildFarming/static/css/main.0a58ef09.css.map",
+    "main.465f8575.js.map": "/Decentralized-_Banking_DefiApp_yeildFarming/static/js/main.465f8575.js.map",
+    "453.96453769.chunk.js.map": "/Decentralized-_Banking_DefiApp_yeildFarming/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a58ef09.css",
+    "static/js/main.465f8575.js"
+  ]
+}
